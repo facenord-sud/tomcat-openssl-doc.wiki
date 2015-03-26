@@ -28,3 +28,20 @@ Numa:
 * work on the presentation and the report
 
 John: worked on both the presentation and the initial plan, read some code and documentation of OpenSSL
+
+## Week 6 (23.03-29.03)
+
+Numa: 
+
+* Extracted the code from tc-native, compile it
+* Started to take the code from Netty to have the same SSL support as in Netty. Not finished, but loading the native library and some other stuffs already works. See https://github.com/facenord-sud/tomcat-openssl
+* Looked carefully how JSSE with Nio2 is implemented in Tomcat and writing a wiki page about that: https://github.com/facenord-sud/tomcat-openssl-doc/wiki/SSL-in-tomcat
+* Started to plan how to implement OpenSSL into Tomcat
+
+## Week 7 (30.03-05.04)
+
+Numa:
+
+* Define how to build and integrate the project in Tomcat
+* Determine exactly how to integrate with Tomcat
+* Start by implementing the classes for the integration
