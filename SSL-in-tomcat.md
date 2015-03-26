@@ -13,6 +13,8 @@ With JSSE, the basics tasks of sll are done in the package `apache.tomcat.util.n
 The intialization of SSL is done in the class `org.apache.coyote.http11.Http11Nio2Protocol`
 Handshaking, decoding and encoding are done in the class `org.apache.tomcat.util.net.SecureNio2Channel`
 
+![basic uml diagram of ssl in tomcat](https://github.com/facenord-sud/tomcat-openssl-doc/blob/master/ssl-uml.png#)
+
 ## org.apache.coyote.http11.Http11Nio2Protocol
 
 Do some settings and other stuffs and d'ont really undeerstand from now. It seemes that that the inner class Http11ConnectionHandler deal with socket. Like processing a new request and releasing the resource when neede.
