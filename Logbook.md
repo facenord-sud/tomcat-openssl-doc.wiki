@@ -58,7 +58,7 @@ John
 
 * use commands such as jstack on Netty and netty tc native (strace may get fuzzy when used on a java process) to reverse  engineer parts of the code (instead of browsing threw all the code), this may enable us to quickly find the important parts of the code
 
-* Once the I have traced the important parts of the code, I can try and figure out how to integrate it into Tomcat (perhaps also using some command like strace on Tomcat)
+* Once I have traced the important parts of the code, I can try and figure out how to integrate it into Tomcat (perhaps also using some command like strace on Tomcat)
 
 * Document the findings and add a wiki page about it
 
