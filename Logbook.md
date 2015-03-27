@@ -38,6 +38,14 @@ Numa:
 * Looked carefully how JSSE with Nio2 is implemented in Tomcat and writing a wiki page about that: https://github.com/facenord-sud/tomcat-openssl-doc/wiki/SSL-in-tomcat
 * Started to plan how to implement OpenSSL into Tomcat
 
+John
+
+* installed Fedora because some issues occured while building tc native for Netty on my Debian
+
+* installed Netty and built tc-native for Netty
+
+* installed Tomcat and built tc-native
+
 ## Week 7 (30.03-05.04)
 
 Numa:
@@ -45,3 +53,13 @@ Numa:
 * Define how to build and integrate the project in Tomcat
 * Determine exactly how to integrate with Tomcat
 * Start by implementing the classes for the integration
+
+John
+
+* use commands such as jstack on Netty and netty tc native (strace may get fuzzy when used on a java process) to reverse  engineer parts of the code (instead of browsing threw all the code), this may enable us to quickly find the important parts of the code
+
+* Once the I have traced the important parts of the code, I can try and figure out how to integrate it into Tomcat (perhaps also using some a command like strace on Tomcat)
+
+* Document the findings and add a wiki page about it
+
+* Begin an implementation 
