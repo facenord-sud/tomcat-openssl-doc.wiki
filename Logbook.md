@@ -50,7 +50,7 @@ John
 
 Numa:
 
-* Define how to build and integrate the project in Tomcat [ x ]
+* Define how to build and integrate the project in Tomcat --> ok
 * Determine exactly how to integrate with Tomcat
 * Start by implementing the classes for the integration
 
