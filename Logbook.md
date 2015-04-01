@@ -50,7 +50,7 @@ John
 
 Numa:
 
-* Define how to build and integrate the project in Tomcat --> ok
+* Define how to build and integrate the project in Tomcat --> ok, see the README of tomcat-openssl
 * Determine exactly how to integrate with Tomcat
 * Start by implementing the classes for the integration
 
