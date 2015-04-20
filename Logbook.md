@@ -52,7 +52,8 @@ Numa:
 
 * Define how to build and integrate the project in Tomcat --> ok, see the README of tomcat-openssl
 * Determine exactly how to integrate with Tomcat
-* Start by implementing the classes for the integration
+* Deeper look at the JSSE implementation in Tomcat
+* Start to put in place the structure of the project
 
 John
 
@@ -63,3 +64,28 @@ John
 * Document the findings and add a wiki page about it
 
 * Begin an implementation 
+
+## Week 8 (6-12 April)
+
+John leaves this project, the tasks of the last week were never done.
+
+Numa:
+
+* Search for a nice way how to handle the case of the SSLContext
+* Implement a way to handle the case of the SSLContext
+* Write a little Wiki about how the project is, what are the problems and how they will be resolved
+* Search a way how to handle the SSL certificates with OpenSSL and Nio2 connector 
+* Edit the Ant file to provide an easy way to compile, deploy and run the project
+
+## Week 9 (13-19 April)
+
+* OpenSSL seems to be initialized correctly
+* SSL certificates management is simplified as much as possible. In consequence less options are available in comparaison to the JSSE implementation
+* Manage to build and embed the native library
+* An SSLEngine is implemented, but not working
+
+## Week 10 (20-26 April)
+
+* Debug the OpenSSL engine
+* If debugging works, have a look at how to run tomcat test with our implementation
+* Rémy Maucherat should have a look at the end of the week to the OpenSSL engine if the debugging fails
