@@ -89,3 +89,15 @@ Numa:
 * Debug the OpenSSL engine
 * If debugging works, have a look at how to run tomcat test with our implementation
 * Rémy Maucherat should have a look at the end of the week to the OpenSSL engine if the debugging fails
+
+## Week 11 (27 April - 03 May)
+
+* Did the mid-term presentation
+* The openssl implementation run on my laptop
+* Did some clean up
+* Configured the test suite
+
+## Week 12 (04 - 10 May)
+
+* Make the test suite to work with my tls implementation
+* enable more configuration options 
