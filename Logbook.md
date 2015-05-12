@@ -101,3 +101,8 @@ Numa:
 
 * Make the test suite to work with my tls implementation
 * enable more configuration options 
+
+## Week 13 (11-18 May)
+
+* The test suite work, but some tests they should not are skipped
+* enable configuration options to avoid less skipped tests
